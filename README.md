@@ -5,7 +5,7 @@
 
 I'm a Software Engineering undergraduate at SLIIT with an interest in building practical software solutions and learning modern technologies.
 
-- 🎓 Final-Year Software Engineering Undergraduate at SLIIT
+- 🎓 Software Engineering Undergraduate at SLIIT
 - 💻 Interested in Full-Stack Development and AI Integration
 - 🚀 Building applications using modern web technologies
 - 🌱 Currently developing StockSense, an AI-assisted inventory management platform
