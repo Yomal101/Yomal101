@@ -37,7 +37,7 @@ Explore my repositories to see my software development projects, university work
 ### 🤝 Connect With Me
 
 - GitHub: [Yomal101](https://github.com/Yomal101)
-- LinkedIn: [Yomal Bimsara](www.linkedin.com/in/yomal-bimsara-8aa222267)
+- LinkedIn: [Yomal Bimsara](https://www.linkedin.com/in/yomal-bimsara-8aa222267/)
 
 
   
