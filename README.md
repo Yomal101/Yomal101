@@ -39,11 +39,6 @@ Explore my repositories to see my software development projects, university work
 - GitHub: [Yomal101](https://github.com/Yomal101)
 - LinkedIn: [Yomal Bimsara](https://www.linkedin.com/in/yomal-bimsara-8aa222267/)
 
----
-
-## 🏆 GitHub Trophies
-
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Yomal101&theme=darkhub&column=4)](https://github.com/ryo-ma/github-profile-trophy)
 
 
 
